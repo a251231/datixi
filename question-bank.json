@@ -1,12 +1,12 @@
 {
-  "version": "2026.10.22.1",
+  "version": "2026.12.08.1",
   "title": "质量体系知识竞赛题库",
-  "updatedAt": "2026-10-22T17:11:53+08:00",
+  "updatedAt": "2026-12-08T10:50:58+08:00",
   "source": "2026年锂源大体系知识竞赛题库（20260808更新）.docx",
-  "questionCount": 1902,
+  "questionCount": 1920,
   "typeCounts": {
-    "single_choice": 1100,
-    "multiple_choice": 297,
+    "single_choice": 1116,
+    "multiple_choice": 299,
     "true_false": 395,
     "fill_blank": 59,
     "short_answer": 51
@@ -35436,6 +35436,351 @@
         "B"
       ],
       "sourceIndex": 1902,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255298_1",
+      "type": "single_choice",
+      "question": "质量管理大师戴明先生在其著名的质量管理十四条中指出“停止依靠检验达成质量的做法”，这句话的含义是（）",
+      "options": [
+        "企业雇佣了太多的检验人员，对经营来说是不经济的。",
+        "质量是设计和生产出来的，不是检验出来的。",
+        "在大多数情况下，应该由操作人员自己来保证质量，而不是靠检验员保证。",
+        "人工检验的效率和准确率较低，依靠检验是不能保证质量的。"
+      ],
+      "answers": [
+        "质量是设计和生产出来的，不是检验出来的。"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 1903,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255298_5",
+      "type": "multiple_choice",
+      "question": "分析阶段的主要任务有 。（）",
+      "options": [
+        "寻找产生缺陷的可能原因",
+        "确定产生缺陷的关键原因及其影响",
+        "制订控制计划",
+        "对关键原因进行验证"
+      ],
+      "answers": [
+        "寻找产生缺陷的可能原因",
+        "确定产生缺陷的关键原因及其影响",
+        "对关键原因进行验证"
+      ],
+      "answerLetters": [
+        "A",
+        "B",
+        "D"
+      ],
+      "sourceIndex": 1904,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255298_9",
+      "type": "single_choice",
+      "question": "在下列哪些情况中可以使用方差分析方法（）",
+      "options": [
+        "比较多个正态总体的均值是否相等",
+        "比较多个正态总体的方差是否相等",
+        "比较多个总体的分布类型是否相同",
+        "分解数据的总变异（Variation）为若干有意义的分量"
+      ],
+      "answers": [
+        "比较多个正态总体的均值是否相等"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 1905,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255299_11",
+      "type": "single_choice",
+      "question": "在下列陈述中，不正确的是（）",
+      "options": [
+        "六西格玛管理仅是适合于制造过程质量改进的工具；",
+        "六西格玛管理是保持企业经营业绩持续改善的系统方法；",
+        "六西格玛管理是增强企业领导力和综合素质的管理模式；",
+        "六西格玛管理是不断提高顾客满意程度的科学方法。"
+      ],
+      "answers": [
+        "六西格玛管理仅是适合于制造过程质量改进的工具；"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 1906,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255299_12",
+      "type": "single_choice",
+      "question": "在定义阶段结束时，下述哪些内容应当得以确定（）a.项目目标 b)项目预期的财务收益 c)项目所涉及的主要流程 d)项目团队成员",
+      "options": [
+        "a），",
+        "b）和c），",
+        "a）、b）和d），",
+        "全选"
+      ],
+      "answers": [
+        "全选"
+      ],
+      "answerLetters": [
+        "D"
+      ],
+      "sourceIndex": 1907,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255299_13",
+      "type": "single_choice",
+      "question": "下列说法错误的是（）",
+      "options": [
+        "界定阶段包括界定项目范围、组成团队。",
+        "测量阶段主要是测量过程的绩效，即Y，在测量前要验证测量系统的有效性，找到并确认影响Y的关键原因。",
+        "分析阶段主要是针对Y 进行原因分析，找到并验证关键原因。",
+        "改进阶段主要是针对关键原因X 寻找改进措施，并验证改进措施。"
+      ],
+      "answers": [
+        "测量阶段主要是测量过程的绩效，即Y，在测量前要验证测量系统的有效性，找到并确认影响Y的关键原因。"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 1908,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255299_17",
+      "type": "single_choice",
+      "question": "一批数据的描述性统计量计算结果显示，均值和中位数都是100。这时，在一般情况下可以得到的结论是（）",
+      "options": [
+        "此分布为对称分布",
+        "此分布为正态分布",
+        "此分布为均匀分布",
+        "以上各结论都不能肯定"
+      ],
+      "answers": [
+        "以上各结论都不能肯定"
+      ],
+      "answerLetters": [
+        "D"
+      ],
+      "sourceIndex": 1909,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255299_19",
+      "type": "single_choice",
+      "question": "下列描述哪个不适宜用检查表（）",
+      "options": [
+        "有流程的地方都应当使用",
+        "当人的因素是波动的主要原因时",
+        "面对复杂或重复的流程",
+        "容易疏忽的环节"
+      ],
+      "answers": [
+        "有流程的地方都应当使用"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 1910,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255299_21",
+      "type": "single_choice",
+      "question": "控制阶段使用工具的顺序是（）",
+      "options": [
+        "风险评估一防错设计一控制图",
+        "风险评估一检查表一控制图",
+        "防错设计一检查表一控制图",
+        "检查表一防错设计一控制图"
+      ],
+      "answers": [
+        "风险评估一防错设计一控制图"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 1911,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255299_23",
+      "type": "single_choice",
+      "question": "检验A 与 B 的总体均值是否有差异的验证结果(显著性水平5%)，得到P值为 0.0019,对此解释正确的是（）",
+      "options": [
+        ".A和 B的总体均值相同",
+        ".A和 B的总体均值不相同",
+        ".A和 B的总体均值约有0.0019程度的差异",
+        ".P值太小，无法对A与B的总体均值下任何结论"
+      ],
+      "answers": [
+        ".A和 B的总体均值不相同"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 1912,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255299_24",
+      "type": "single_choice",
+      "question": "进行假设检验（T检验）分析时，没有必要确认的内容是（）",
+      "options": [
+        "正态性检验，",
+        "方差齐性检验，",
+        "设定显著性水平，",
+        "设定管理水平"
+      ],
+      "answers": [
+        "设定管理水平"
+      ],
+      "answerLetters": [
+        "D"
+      ],
+      "sourceIndex": 1913,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255299_26",
+      "type": "single_choice",
+      "question": "六西格玛团队分析了历史上本车间产量与温度（X1）及反应时间（X2）的记录。建立了Y 对于X1 及X2 的线性回归方程，并进行了ANOVA、回归系数显著性检验、相关系数计算等，证明我们选择的模型是有意义的，各项回归系数也都是显著的。下面应该进行（）",
+      "options": [
+        "结束回归分析，将选定的回归方程用于预报等",
+        "进行残差分析，以确认数据与模型拟合得是否很好，看能否进一步改进模型",
+        "进行响应曲面设计，选择使产量达到最大的温度及反应时间",
+        "进行因子试验设计，看是否还有其它变量也对产量有影响，扩大因子选择的范围"
+      ],
+      "answers": [
+        "进行残差分析，以确认数据与模型拟合得是否很好，看能否进一步改进模型"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 1914,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255299_28",
+      "type": "single_choice",
+      "question": "响应变量Y 与两个自变量（原始数据）X1及X2建立的回归方程为Y=2.1X1 + 2.3X2，由此方程可以得到结论是（）",
+      "options": [
+        "X1对Y 的影响比X2对Y 的影响要显著得多",
+        "X1对Y 的影响比X2对Y 的影响相同",
+        "X2对Y 的影响比X1对Y 的影响要显著得多",
+        "仅由此方程不能对X1及X2对Y 影响大小作出判定"
+      ],
+      "answers": [
+        "仅由此方程不能对X1及X2对Y 影响大小作出判定"
+      ],
+      "answerLetters": [
+        "D"
+      ],
+      "sourceIndex": 1915,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255300_29",
+      "type": "single_choice",
+      "question": "下列内容中, 绘制控制图时确定合理子组的原则是（）",
+      "options": [
+        "子组数量应该在5个以下",
+        "组内差异只由普通原因造成",
+        "组内差应大于组间差 D.不存在组内差异"
+      ],
+      "answers": [
+        "组内差异只由普通原因造成"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 1916,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255300_30",
+      "type": "multiple_choice",
+      "question": "在质量功能展开中, 质量屋的 “屋顶” 三角形表示（）",
+      "options": [
+        "工程特征之间的相关性",
+        "B顾客需求之间的相关性",
+        "工程特性的设计目标",
+        "D工程特征与顾客需求的相关性"
+      ],
+      "answers": [
+        "工程特征之间的相关性"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 1917,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255300_32",
+      "type": "single_choice",
+      "question": "在分析X − R控制图时应（）",
+      "options": [
+        "先分析 X 图然后再分析R 图",
+        "先分析 R 图然后再分析X 图",
+        "X 图和R 图无关，应单独分析",
+        "以上答案都不对"
+      ],
+      "answers": [
+        "先分析 R 图然后再分析X 图"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 1918,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255300_33",
+      "type": "single_choice",
+      "question": "对于流水线上生产的一大批二极管的输出电压进行了测定。经计算得知，它们的中位数为2.3V。5 月8 日上午，从该批随机抽取了400 个二极管，对于它们的输出电压进行了测定。记X 为输出电压比2.3V 大的电子管数，结果发现，X=258 支。为了检测此时的生产是否正常。先要确定X 的分布。可以断言（）",
+      "options": [
+        "X 近似为均值是200，标准差是20 的正态分布。",
+        "X 近似为均值是200，标准差是10 的正态分布。",
+        "X 是（180，220）上的均匀分布。",
+        "X 是（190，210）上的均匀分布。"
+      ],
+      "answers": [
+        "X 近似为均值是200，标准差是10 的正态分布。"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 1919,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698255300_34",
+      "type": "single_choice",
+      "question": "为了保持产品质量的持续稳定，最应该针对哪些过程建立控制用控制图。（）",
+      "options": [
+        "所有生产过程",
+        "过程能力很强Cpk≥2",
+        "过程能力很差 Cpk≤0.5",
+        "偶发质量问题的关键过程"
+      ],
+      "answers": [
+        "偶发质量问题的关键过程"
+      ],
+      "answerLetters": [
+        "D"
+      ],
+      "sourceIndex": 1920,
       "source": "italent-review"
     }
   ]
