@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.08.4",
+  "version": "2026.12.08.5",
   "title": "质量体系知识竞赛题库",
-  "updatedAt": "2026-12-08T11:03:12+08:00",
+  "updatedAt": "2026-12-08T11:06:23+08:00",
   "source": "2026年锂源大体系知识竞赛题库（20260808更新）.docx",
-  "questionCount": 1985,
+  "questionCount": 1986,
   "typeCounts": {
-    "single_choice": 1165,
+    "single_choice": 1166,
     "multiple_choice": 315,
     "true_false": 395,
     "fill_blank": 59,
@@ -37086,6 +37086,25 @@
         "D"
       ],
       "sourceIndex": 1985,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796699182809_51",
+      "type": "single_choice",
+      "question": "实验设计的目的是（）",
+      "options": [
+        "以尽可能多的实验次数，获取最优化的参数组合方案",
+        "以尽可能少的实验次数，获得尽可能多的信息，达到实验目的",
+        "确保对全部可能的情况进行实验，以获取最优化的参数组合方案",
+        "以上都不是"
+      ],
+      "answers": [
+        "以尽可能少的实验次数，获得尽可能多的信息，达到实验目的"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 1986,
       "source": "italent-review"
     }
   ]
