@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.08.3",
+  "version": "2026.12.08.4",
   "title": "质量体系知识竞赛题库",
-  "updatedAt": "2026-12-08T11:01:39+08:00",
+  "updatedAt": "2026-12-08T11:03:12+08:00",
   "source": "2026年锂源大体系知识竞赛题库（20260808更新）.docx",
-  "questionCount": 1978,
+  "questionCount": 1985,
   "typeCounts": {
-    "single_choice": 1163,
-    "multiple_choice": 310,
+    "single_choice": 1165,
+    "multiple_choice": 315,
     "true_false": 395,
     "fill_blank": 59,
     "short_answer": 51
@@ -36931,6 +36931,161 @@
         "C"
       ],
       "sourceIndex": 1978,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698988561_36",
+      "type": "single_choice",
+      "question": "为了判断某班的日产量是否比原来的1800台有所提高，抽取了30天的产量，发现日产量平均值为1810台。对此可以得到判断（）",
+      "options": [
+        "日产量平均值为1810台，确实比原来的1800台有显著提高",
+        "只提高10台，产量的提高肯定是不显著的",
+        "必须提供整体标准差的信息，否则不可能做出判断",
+        "不必提供整体标准差的信息，只要提供样本标准差的信息就可做出判断"
+      ],
+      "answers": [
+        "不必提供整体标准差的信息，只要提供样本标准差的信息就可做出判断"
+      ],
+      "answerLetters": [
+        "D"
+      ],
+      "sourceIndex": 1979,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698988562_46",
+      "type": "single_choice",
+      "question": "关于试验误差，以下描述正确的是（）",
+      "options": [
+        "试验误差可能由实验材料，方法手段等多种因素引起",
+        "增加试验的运行次数能够显著地降低试验误差",
+        "只能通过改善试验用到的材料来降低试验误差",
+        "通过严谨的实验设计能够彻底的消除实验误差"
+      ],
+      "answers": [
+        "试验误差可能由实验材料，方法手段等多种因素引起"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 1980,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698988564_90",
+      "type": "multiple_choice",
+      "question": "选择合适的试验设计DOE方法，可以帮助我们（）：",
+      "options": [
+        "筛选出关键的输入因素",
+        "筛选出关键的输出响应",
+        "C预测和优化输出响应的结果",
+        "消除试验误差"
+      ],
+      "answers": [
+        "筛选出关键的输入因素",
+        "C预测和优化输出响应的结果"
+      ],
+      "answerLetters": [
+        "A",
+        "C"
+      ],
+      "sourceIndex": 1981,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698988564_91",
+      "type": "multiple_choice",
+      "question": "标准作业规程SOP是保证作业质量的前提。以下有关标准作业规程制定的说法正确的是（）",
+      "options": [
+        "标准作业规程必须具体到每一步的作业或动作",
+        "标准作业规程是由现场工人自己编写的",
+        "标准作业规程需要考虑过程失效模式和效应分析表",
+        "标准作业规程必须考虑作业的具体条件"
+      ],
+      "answers": [
+        "标准作业规程必须具体到每一步的作业或动作",
+        "标准作业规程需要考虑过程失效模式和效应分析表",
+        "标准作业规程必须考虑作业的具体条件"
+      ],
+      "answerLetters": [
+        "A",
+        "C",
+        "D"
+      ],
+      "sourceIndex": 1982,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698988564_92",
+      "type": "multiple_choice",
+      "question": "标准化的好处很多，可以（）",
+      "options": [
+        "大幅降低错误发生的可能性",
+        "帮助企业积累相关的知识和经验",
+        "使新手更快速的、更有效的开始工作",
+        "激发员工更多的创造性"
+      ],
+      "answers": [
+        "大幅降低错误发生的可能性",
+        "帮助企业积累相关的知识和经验",
+        "使新手更快速的、更有效的开始工作"
+      ],
+      "answerLetters": [
+        "A",
+        "B",
+        "C"
+      ],
+      "sourceIndex": 1983,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698988564_94",
+      "type": "multiple_choice",
+      "question": "某项目改进团队在进行实验分析时，没有发现任何显著的因子和交互作用，这可能是因为（）",
+      "options": [
+        "遗漏了关键因子",
+        "因子水平设置不合理",
+        "测量系统的分析能力不够",
+        "过程处于非受控状态"
+      ],
+      "answers": [
+        "遗漏了关键因子",
+        "因子水平设置不合理",
+        "测量系统的分析能力不够",
+        "过程处于非受控状态"
+      ],
+      "answerLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourceIndex": 1984,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796698988564_96",
+      "type": "multiple_choice",
+      "question": "在实施PFMEA(过程的故障模式和影响分析)时，需要识别潜在故障（或称为失效）所产生的影响的后果，应该从以下哪些方面考虑潜在故障的后果（）：",
+      "options": [
+        "对产品安全和政府法规符合性的影响",
+        "对下一道工序或后续工序的影响",
+        "对产品性能和寿命的影响",
+        "对操作者和设备的安全性的影响"
+      ],
+      "answers": [
+        "对产品安全和政府法规符合性的影响",
+        "对下一道工序或后续工序的影响",
+        "对产品性能和寿命的影响",
+        "对操作者和设备的安全性的影响"
+      ],
+      "answerLetters": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourceIndex": 1985,
       "source": "italent-review"
     }
   ]
