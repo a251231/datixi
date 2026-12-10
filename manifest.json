@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.10.1",
+  "version": "2026.12.10.2",
   "title": "质量体系知识竞赛题库",
-  "updatedAt": "2026-12-10T08:34:34+08:00",
-  "questionCount": 2036,
+  "updatedAt": "2026-12-10T08:36:30+08:00",
+  "questionCount": 2091,
   "typeCounts": {
-    "single_choice": 1207,
-    "multiple_choice": 324,
+    "single_choice": 1259,
+    "multiple_choice": 327,
     "true_false": 395,
     "fill_blank": 59,
     "short_answer": 51

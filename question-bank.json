@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.10.1",
+  "version": "2026.12.10.2",
   "title": "质量体系知识竞赛题库",
-  "updatedAt": "2026-12-10T08:34:34+08:00",
+  "updatedAt": "2026-12-10T08:36:30+08:00",
   "source": "2026年锂源大体系知识竞赛题库（20260808更新）.docx",
-  "questionCount": 2036,
+  "questionCount": 2091,
   "typeCounts": {
-    "single_choice": 1207,
-    "multiple_choice": 324,
+    "single_choice": 1259,
+    "multiple_choice": 327,
     "true_false": 395,
     "fill_blank": 59,
     "short_answer": 51
@@ -38090,6 +38090,1051 @@
         "C"
       ],
       "sourceIndex": 2036,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987731_1",
+      "type": "single_choice",
+      "question": "六西格玛项目聚集于过程进行改进，并始终围绕过程进行测量、分析与改进；在测量阶段需要绘制详细的流程图，以识别流程中可能影响结果的变量，关于流程图以下说法正确的是（）",
+      "options": [
+        "流程图应根据实际情况进行绘制，可不参照SIPOC的流程范围；",
+        "通过流程图分析，识别每个操作步骤的所有输入变量，并把变量区分为可控与非可控因子；",
+        "通过流程分析，根据输入变量出现的频率确定是否作为下一步的分析因子；"
+      ],
+      "answers": [
+        "通过流程图分析，识别每个操作步骤的所有输入变量，并把变量区分为可控与非可控因子；"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2037,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987732_2",
+      "type": "single_choice",
+      "question": "下面是DOE实验全模型与删减模型效果比较，下面说法正确的是（）",
+      "options": [
+        "删减模型效果比全模型要好，因为R-Sq (预测)有所提升并且两者更接近了；",
+        "删减模型效果比全模型要差，因为R-Sq(预测)有所提升；",
+        "删减模型效果比全模型要差，因为R-Sq（调整）有所降低；",
+        "删减模型效果比全模型要好，因为R-Sq（调整）所有降低；"
+      ],
+      "answers": [
+        "删减模型效果比全模型要好，因为R-Sq (预测)有所提升并且两者更接近了；"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 2038,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987732_4",
+      "type": "single_choice",
+      "question": "某个产品的强度测得平均为1675，标准差为13，如果客户要求其强度为1700±50，则CP与CPK分别是多少（）",
+      "options": [
+        "CP1.28，CPK 0.64；",
+        "CP0.64，CPK1.28"
+      ],
+      "answers": [
+        "CP1.28，CPK 0.64；"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 2039,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987732_5",
+      "type": "single_choice",
+      "question": "为了防止试验者未知的但可能会对响应变量产生的某种系统的影响，项目小组在设计运行方案时应采取什么样的措施（）；",
+      "options": [
+        "重复试验；",
+        "随机化；",
+        "增加中心点；",
+        "区组化；"
+      ],
+      "answers": [
+        "随机化；"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2040,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987732_6",
+      "type": "single_choice",
+      "question": "以下关于六西格玛项目定义阶段常用工具描述错误的是（）",
+      "options": [
+        "排列图用于确定优先选择的六西格玛课题；",
+        "甘特图用于项目整体进度计划与各阶段具体任务进展情况的掌控；",
+        "SIPOC用于确定项目的详细流程及开始与结束结点；",
+        "树图用于对顾客声音的展开，将笼统的顾客需求转换成具体的CTQ要求"
+      ],
+      "answers": [
+        "SIPOC用于确定项目的详细流程及开始与结束结点；"
+      ],
+      "answerLetters": [
+        "C"
+      ],
+      "sourceIndex": 2041,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987732_7",
+      "type": "single_choice",
+      "question": "学习六西格玛必须要与MINITAB学习进行有效结合，关于MINITAB描述错误的是（）",
+      "options": [
+        "数据分析的结果一般会输出在会话窗口中；",
+        "数据窗即工作表一般默认数据是向右；",
+        "列表头显示T代表数据是文本型；",
+        "在做分析时，同一样本数据如果在不同列中，一般首先要进行堆叠，然后再进行分析；"
+      ],
+      "answers": [
+        "数据窗即工作表一般默认数据是向右；"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2042,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987732_8",
+      "type": "single_choice",
+      "question": "关于反映分布宽度的统计量描述错误的是（）",
+      "options": [
+        "标准差；",
+        "方差；",
+        "中位数；",
+        "极差"
+      ],
+      "answers": [
+        "中位数；"
+      ],
+      "answerLetters": [
+        "C"
+      ],
+      "sourceIndex": 2043,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987732_9",
+      "type": "single_choice",
+      "question": "六西格玛测量阶段主要工作内容描述不正确的是（）",
+      "options": [
+        "A用于寻找X并确定要因；",
+        "B寻找X并进行初步筛选；",
+        "C对Y的测量系统进行确定，并导出X变量；",
+        "对Y的过程能力进行评估"
+      ],
+      "answers": [
+        "A用于寻找X并确定要因；"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 2044,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987732_10",
+      "type": "single_choice",
+      "question": "在测量阶段我们首先要确保测量系统的稳定与可靠，要开展GR&R分析，计量型GR&R主要评估那些统计特性（）【1、重复性； 2、线性； 3、稳定性； 4、再现性； 5、偏倚】",
+      "options": [
+        "1+4；",
+        "2+3+5；",
+        "1+2+3+4+5；",
+        "2+5"
+      ],
+      "answers": [
+        "1+4；"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 2045,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987732_11",
+      "type": "single_choice",
+      "question": ".关于计量型测量系统分析，以下描述错误的是（）",
+      "options": [
+        "测量系统分析一般选择10个样品，样品要具有代表性；",
+        "评价人重复测量零部件至少3次；",
+        "随机顺序测量零件并记录测量结果，使用盲测法；",
+        "应选择至少2名操作者，同时操作者应是日常操作该仪器人员；"
+      ],
+      "answers": [
+        "评价人重复测量零部件至少3次；"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2046,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987732_12",
+      "type": "single_choice",
+      "question": "某项目组对喷涂膜厚进行了测量系统分析，经过分析得出重复性18%，再现性为20%，测量系统误差为22%，以下关于此测量系统分析错误的是（）",
+      "options": [
+        "此测量系统结果为基本可接受，可根据其重要性及改善成本决定是否需要再改进；",
+        "此测量系统再现性误差大于重复性误差；",
+        "再现性误差偏大说明主要是操作者本身的原因导致变异偏大，与其它无关；"
+      ],
+      "answers": [
+        "再现性误差偏大说明主要是操作者本身的原因导致变异偏大，与其它无关；"
+      ],
+      "answerLetters": [
+        "C"
+      ],
+      "sourceIndex": 2047,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987732_13",
+      "type": "single_choice",
+      "question": "针对属性类测量系统，如外观类检验等，应开展计数型MSA分析，关于计数型MSA指标描述错误的是（）",
+      "options": [
+        "重复性即自身一致性，即同一人不同次数检验结果的一致性；",
+        "再现性即操作者之间的一致性，即不同人评价的结果一致性；",
+        "测量系统误差即所有人员评价一致性再与标准的一致性；",
+        "重复性与再现性均大于90%，即测量系统可接受。"
+      ],
+      "answers": [
+        "重复性与再现性均大于90%，即测量系统可接受。"
+      ],
+      "answerLetters": [
+        "D"
+      ],
+      "sourceIndex": 2048,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987732_14",
+      "type": "single_choice",
+      "question": "过程能力即过程加工满足客户要求的能力，当某过程的标准差为2时，顾客给定的公差为6时，关于过程能力描述错误的是（）",
+      "options": [
+        "过程能力过低，应设法尽量减少波动；",
+        "由于过程分布位置与目标值不可能重合，所以此时计算的过程能力只能是潜在过程能力；",
+        "CP反映的是过程加工的准确度指标；",
+        "过程能力一般要计算出CP与CPK，并根据计算结果综合判断改善方向；"
+      ],
+      "answers": [
+        "CP反映的是过程加工的准确度指标；"
+      ],
+      "answerLetters": [
+        "C"
+      ],
+      "sourceIndex": 2049,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987732_15",
+      "type": "single_choice",
+      "question": "以下关于过程能力指标说法错误的是（）",
+      "options": [
+        "CP是衡量过程短期能力的一个指数，只考虑离散程度与规格的比较，同时也考虑了偏移。",
+        "CPK是衡量过程短期能力的一个指数，考虑偏移。",
+        "PP是衡量过程长期能力的一个指数，未考虑偏移。",
+        "PPK衡量过程长期能力的一个指数。考虑偏移。"
+      ],
+      "answers": [
+        "CP是衡量过程短期能力的一个指数，只考虑离散程度与规格的比较，同时也考虑了偏移。"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 2050,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987732_17",
+      "type": "single_choice",
+      "question": "对于一个稳定的分布为正态的生产过程，计算出它的工序能力指数CP =1.65，Cpk =0.92。这时应该对生产过程作出下列判断：（）",
+      "options": [
+        "生产过程的均值偏离目标太远，且过程的标准差太大。",
+        "生产过程的均值偏离目标太远，过程的标准差尚可。",
+        "生产过程的均值偏离目标尚可，但过程的标准差太大。",
+        "对于生产过程的均值偏离目标情况及过程的标准差都不能作出判断。"
+      ],
+      "answers": [
+        "生产过程的均值偏离目标太远，过程的标准差尚可。"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2051,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_18",
+      "type": "single_choice",
+      "question": "以下是油烟机三种功能特性，根据卡诺模型请识别出这三种功能分别是实现了什么质量特性（）",
+      "options": [
+        "1、油烟机吸油烟效果；2、油烟机吸油烟； 3、油烟机可净化厨房空气；",
+        "基本质量+一元质量+魅力质量；",
+        "一元质量+基本质量+魅力质量；",
+        "魅力质量+基本质量+一元质量；"
+      ],
+      "answers": [
+        "基本质量+一元质量+魅力质量；"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2052,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_20",
+      "type": "single_choice",
+      "question": "要求过程均值=10，规格下限为8，上限为12。过程A均值=9.5、标准差=2，过程B均值=11、标准差=1；（）；",
+      "options": [
+        "CPK（A）>CPK（B）；",
+        "CPK（A）<CPK（B）；",
+        "CPK（A）=CPK（B）；"
+      ],
+      "answers": [
+        "CPK（A）<CPK（B）；"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2053,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_21",
+      "type": "single_choice",
+      "question": "以下关于假设检验描述错误的是（）；",
+      "options": [
+        "A对于一些未知事实的陈述或声明；",
+        "B统计假设是对总体特性（例如均值，方差和比例）的声明或陈述；",
+        "C假设检验为我们的决策将一个实际问题转换成一个统计问题；",
+        "是基于具有高风险的主观意识判定，最终的结果存在风险；"
+      ],
+      "answers": [
+        "是基于具有高风险的主观意识判定，最终的结果存在风险；"
+      ],
+      "answerLetters": [
+        "D"
+      ],
+      "sourceIndex": 2054,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_22",
+      "type": "single_choice",
+      "question": "关于方差分析ANOVA分析思路描述不正确的是；（）；",
+      "options": [
+        "当随机误差与系统误差不相上下时，表明误差主要是来自于因子的不同水平；",
+        "当随机误差与系统误差相差较大时，表明误差主要来自于因子的不同水平；",
+        "当组间误差与组内误差进行比较，得到F统计值，当F值大于临界值，表明因子是显着的。"
+      ],
+      "answers": [
+        "当随机误差与系统误差不相上下时，表明误差主要是来自于因子的不同水平；"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 2055,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_23",
+      "type": "single_choice",
+      "question": "为了判断冲压车间A车床生产的集烟罩变异性是否比B车床生产的变异性更小，各抽取25个集烟罩后，测量并记录了其宽度的数值，发现两组数据都是正态分布。下面应该进行的是（）",
+      "options": [
+        "双样本等方差检验",
+        "两样本T检验",
+        "两样本配对差值的T检验",
+        "ANOVA检验"
+      ],
+      "answers": [
+        "双样本等方差检验"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 2056,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_24",
+      "type": "single_choice",
+      "question": "“公司的总体终检合格率在过去几个月大幅度下降”，这是某六西格玛项目的问题陈述，关于六西格玛项目陈述以下说明不正确的是（）",
+      "options": [
+        "问题现状描述时不应包含解决方案；",
+        "问题现状描述不应包含原因；",
+        "此问题虽未定量描述，但已经让人准确把握问题的严重度；",
+        "此问题陈述没有包含问题的影响陈述。"
+      ],
+      "answers": [
+        "此问题虽未定量描述，但已经让人准确把握问题的严重度；"
+      ],
+      "answerLetters": [
+        "C"
+      ],
+      "sourceIndex": 2057,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_25",
+      "type": "single_choice",
+      "question": "以下关于回归预测的置信区间与预测区间描述错误的是；（）",
+      "options": [
+        "置信区间是对于一个给出的X均值，Y的平均值的分布区间；",
+        "置信区间是对于一个给出的X均值，Y值的分布区间；",
+        "预测区间是对于一个给出的X值相应的个别Y值的区间。",
+        "预测区间比置信区间宽。"
+      ],
+      "answers": [
+        "置信区间是对于一个给出的X均值，Y值的分布区间；"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2058,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_26",
+      "type": "single_choice",
+      "question": "以下关于相关系数描述错误的是（）",
+      "options": [
+        "、R 取值范围从-1到1，即-1≤R ≤ 1;",
+        "R=-1 意味着一个完全负线性相关；",
+        "R=1 意味着一个完全正线性相关；",
+        "R=0 意味着无相关；"
+      ],
+      "answers": [
+        "R=0 意味着无相关；"
+      ],
+      "answerLetters": [
+        "D"
+      ],
+      "sourceIndex": 2059,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_27",
+      "type": "single_choice",
+      "question": "为了比较A、B、C三种催化剂对硝酸氨产量的影响，在三种催化剂下，各生产了6批产品。进行了单因素方差分析ANOVA后，得到结果如下所显示。（）",
+      "options": [
+        "3 种催化剂效果无显着差异。",
+        "由于P值小于0.05，三种崔化剂有显着差异。",
+        "F值为11.23，判断三种 崔化剂应该没有显着差异。"
+      ],
+      "answers": [
+        "由于P值小于0.05，三种崔化剂有显着差异。"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2060,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_28",
+      "type": "single_choice",
+      "question": "在使用双样本T假设检验时，需要几个假定，以下关于假定描述错误的是（）",
+      "options": [
+        "两个样本应是成对数据；",
+        "两个样本数据符从正态公布",
+        "两个样本要具有可比性；"
+      ],
+      "answers": [
+        "两个样本应是成对数据；"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 2061,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_29",
+      "type": "single_choice",
+      "question": "在六西格玛项目中，会用到很多统计分析工具，这些统计分析工具大部分是基于数据服从正态分布的前提，以下关于正态分布说法错误的是（）",
+      "options": [
+        "正态分布可用均值与标准差来描绘；",
+        "标准的正态分布是均值为0，标准差为1的分布；",
+        "平均值加减6倍的标准差是99.99966%；",
+        "正态分布包含均值、中位数、极差统计量；"
+      ],
+      "answers": [
+        "正态分布包含均值、中位数、极差统计量；"
+      ],
+      "answerLetters": [
+        "D"
+      ],
+      "sourceIndex": 2062,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_30",
+      "type": "single_choice",
+      "question": "在进行实验当中，通常我们先要设计运行表，运行表是根据正交表的原则来进行安排试验的，以下对正交表说法正确的是（）；",
+      "options": [
+        "任两列中不同的搭配出现次数是相等，任一列各水平出现次数不相同；",
+        "任一列各水平数出现的次数相同；",
+        "任两列中，不同的搭配出现的次数是不相等的；",
+        "可以随意排列进行实验；"
+      ],
+      "answers": [
+        "任一列各水平数出现的次数相同；"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2063,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_35",
+      "type": "single_choice",
+      "question": "某六西格玛项目对产品合格率提升做了DOE实验，实验因子是催化剂与深度，得到结果如下，以下对2个因子的效应描述正确的是（）",
+      "options": [
+        "浓度的主效果是12，崔化剂主效果是-4，因此确定浓度比崔化剂影响要大；",
+        "崔化剂主效果是-12，尝试的主效果是4，崔化剂比浓度对良率影响要大；",
+        "崔化剂与浓度的主效果没有显着差异；",
+        "主效应图斜度越小表示主效果越大。"
+      ],
+      "answers": [
+        "崔化剂主效果是-12，尝试的主效果是4，崔化剂比浓度对良率影响要大；"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2064,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_36",
+      "type": "single_choice",
+      "question": "DOE分析主要有五大步骤，第一步是拟合选定模型，以下关于第一步分析错误的是（）",
+      "options": [
+        "首先分析方差表中主效应P值，P值小于0.05，表明模型有效；",
+        "分析模型是否有失拟及弯曲，当P值小于0.05，表时模型没有失拟及弯曲现象；",
+        "R-Sq与R-Sq（调整）值要求越大并且越接近越好；",
+        "S标准差要求越小越好，越小误差越小；"
+      ],
+      "answers": [
+        "分析模型是否有失拟及弯曲，当P值小于0.05，表时模型没有失拟及弯曲现象；"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2065,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_37",
+      "type": "single_choice",
+      "question": "以下关于控制阶段描述正确的是（）",
+      "options": [
+        "控制阶段主要是对改善措施进行再验证过程；",
+        "控制阶段主要是对关键改进X进行持续监控和测量；",
+        "C控制阶段不需要重新制定控制计划；",
+        "控制阶段结束意味着项目组可以停止改进。"
+      ],
+      "answers": [
+        "控制阶段主要是对关键改进X进行持续监控和测量；"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2066,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_38",
+      "type": "single_choice",
+      "question": "分率辩为V的部分因子实验，主因子的影响效果与什么混淆在一起（）",
+      "options": [
+        "四阶交互作用",
+        "B）三阶交互作用",
+        "C）二阶交互作用",
+        "D）五阶交互作用"
+      ],
+      "answers": [
+        "四阶交互作用"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 2067,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_39",
+      "type": "single_choice",
+      "question": "用于评价一个因子在多水平下的变化导致输出变量的平均值变化的指标是()",
+      "options": [
+        "主效应。",
+        "交互效应。",
+        "回归系数。",
+        "平均值。"
+      ],
+      "answers": [
+        "主效应。"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 2068,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_40",
+      "type": "single_choice",
+      "question": "一位工程师每天收集了100~200 件产品，每天抽样数不能保证相同，准备监控每天不合格品数,他应当使用以下哪种控制图？（）",
+      "options": [
+        "U",
+        "Np",
+        "C",
+        "p"
+      ],
+      "answers": [
+        "p"
+      ],
+      "answerLetters": [
+        "D"
+      ],
+      "sourceIndex": 2069,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_41",
+      "type": "single_choice",
+      "question": "某车间冲压件的高度是关键质量特性，确定数据收集样本量为6PCS，抽样间隔是1.5小时，数据类型为计量型，请判断该过程适用于什么控制图？（）",
+      "options": [
+        "适用于均值与极差控制图，不适用于均值与标准差控制图；",
+        "适用于均值与标准差控制图，不适用于均值与极差控制图；",
+        "均值与极差和均值与标准差都适用无差别",
+        "均值与极差和均值与标准差都不适用，应用P"
+      ],
+      "answers": [
+        "适用于均值与极差控制图，不适用于均值与标准差控制图；"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 2070,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_42",
+      "type": "single_choice",
+      "question": "以下说法正确的是（）",
+      "options": [
+        "产品质量特性落在大于（U±3σ）一侧的概念是0.27%；",
+        "处于受控的过程中，只有偶因没有异因；",
+        "过程中只有偶因没有异因时产品的合格率可以达到100%",
+        "统计稳态下，过程不会产生不合格；"
+      ],
+      "answers": [
+        "处于受控的过程中，只有偶因没有异因；"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2071,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987733_43",
+      "type": "single_choice",
+      "question": "以下关于预控制图说法错误的是（）",
+      "options": [
+        "预控制图可适用于计量型及计数型数据；",
+        "使用颜色表示工序状态",
+        "控制限与规格限不相同；",
+        "预控制图不是SPC"
+      ],
+      "answers": [
+        "控制限与规格限不相同；"
+      ],
+      "answerLetters": [
+        "C"
+      ],
+      "sourceIndex": 2072,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_45",
+      "type": "single_choice",
+      "question": "控制图是其随着时间推移来跟踪过程的能力，它依据什么原理（）",
+      "options": [
+        "6西格玛原理；",
+        "3SIGMA原理；",
+        "中心极限定理原理"
+      ],
+      "answers": [
+        "3SIGMA原理；"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2073,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_46",
+      "type": "single_choice",
+      "question": "小概率事件原理阐述的是：小概率事件（）",
+      "options": [
+        "A在一次试验中几乎不可能发生",
+        "在一次试验有可能不发生",
+        "在多次试验中几乎不可能发生",
+        "D在多次试验中不发生"
+      ],
+      "answers": [
+        "A在一次试验中几乎不可能发生"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 2074,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_47",
+      "type": "single_choice",
+      "question": "对于每天抽检数量不同的情况下，使用不合格率控制图，以下描述错误的是（）",
+      "options": [
+        "控制限就会变成城墙形状；",
+        "当子组变化在目标值±25%以内时，可以取子组平均值做为控制限；",
+        "必定控制限是一条直线，否则就不是控制图；",
+        "属于计数型控制图一种，并数据为二项分布。"
+      ],
+      "answers": [
+        "必定控制限是一条直线，否则就不是控制图；"
+      ],
+      "answerLetters": [
+        "C"
+      ],
+      "sourceIndex": 2075,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_48",
+      "type": "single_choice",
+      "question": "粘胶项目组在分析阶段计划对温度因子进行分析，以确定其是否对粘胶强度有显着的影响，计划在60、70、80度分别进行试验，应使用什么方法进行检验；（）；",
+      "options": [
+        "ANOVA分析；",
+        "单样本T检验；",
+        "多元回归分析；",
+        "双样本T检验；"
+      ],
+      "answers": [
+        "ANOVA分析；"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 2076,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_49",
+      "type": "single_choice",
+      "question": "在分析X −S控制图时应（）",
+      "options": [
+        "先分析X 图然后再分析S图",
+        "先分析S图然后再分析X 图",
+        "X 图和S图无关，应单独分析",
+        "以上答案都不对"
+      ],
+      "answers": [
+        "先分析S图然后再分析X 图"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2077,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_50",
+      "type": "single_choice",
+      "question": "某零部件采购周期的平均值是50，标准差是5，如果采购周期超出60天认为不合格，那么合格率是（） 。",
+      "options": [
+        "68.3%",
+        "84.1%",
+        "95.4%",
+        "97.7%"
+      ],
+      "answers": [
+        "97.7%"
+      ],
+      "answerLetters": [
+        "D"
+      ],
+      "sourceIndex": 2078,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_51",
+      "type": "single_choice",
+      "question": "加工某一零件，需经过三道工序，已知第一、二、三道工序的不合格品率分别是2%，3%，5%，且各道工序互不影响，则流通合格品率RTY=（）",
+      "options": [
+        "0.969",
+        "0.097",
+        "0.699",
+        "0.903"
+      ],
+      "answers": [
+        "0.903"
+      ],
+      "answerLetters": [
+        "D"
+      ],
+      "sourceIndex": 2079,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_52",
+      "type": "single_choice",
+      "question": "在测量系统分析中，不同评价人使用一件测量设备，对同一零件的某一个特性进行多次测量平均值的变差，称为（）",
+      "options": [
+        "重复性；",
+        "线性；",
+        "准确性；",
+        "再现性；"
+      ],
+      "answers": [
+        "再现性；"
+      ],
+      "answerLetters": [
+        "D"
+      ],
+      "sourceIndex": 2080,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_53",
+      "type": "single_choice",
+      "question": "以下关于假设检验的目的描述错误的是（）",
+      "options": [
+        "假设检验在分析阶段主要用来确定要因；",
+        "假设检验在改善阶段主要用来验证改善方案是否有效；",
+        "假设检验在分析阶段主要用来对因子进行初步筛选；"
+      ],
+      "answers": [
+        "假设检验在分析阶段主要用来对因子进行初步筛选；"
+      ],
+      "answerLetters": [
+        "C"
+      ],
+      "sourceIndex": 2081,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_54",
+      "type": "single_choice",
+      "question": "A产品平均交付周期为39天，问：有没有偏离目标？，H0与H1分别是什么；（）",
+      "options": [
+        "HO,μ=39 H1,μ≠39；",
+        "HO,μ≠39 H1,μ=39；",
+        "HO,μ≥39 H1,μ＜39；"
+      ],
+      "answers": [
+        "HO,μ=39 H1,μ≠39；"
+      ],
+      "answerLetters": [
+        "A"
+      ],
+      "sourceIndex": 2082,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_55",
+      "type": "single_choice",
+      "question": "某化工厂为了验证合成氨时温度是否显着影响得率，在4种不同温度下分别完成了4组实验，通过ANOVA分析，结果如下，结果中因子均方和MS为（） 。",
+      "options": [
+        "11.48",
+        "28.02",
+        "2.26",
+        "4.44"
+      ],
+      "answers": [
+        "28.02"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2083,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_56",
+      "type": "single_choice",
+      "question": "下面是Y和X成对数据的散点图和相关性分析结果：Y和X的pearson相关系数=-0.964，P值=0.000，能够得出的最确切的结论为（）。",
+      "options": [
+        "X是Y的重要影响因素",
+        "两组数据有较强的因果关系",
+        "两组数据有很强的相关性",
+        "目前无法得出任何结论，只有进一步进行回归分析"
+      ],
+      "answers": [
+        "两组数据有很强的相关性"
+      ],
+      "answerLetters": [
+        "C"
+      ],
+      "sourceIndex": 2084,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_58",
+      "type": "single_choice",
+      "question": "关于实验设计中的混杂结构，意思为：（）",
+      "options": [
+        "混杂了实验数据；",
+        "主因子的影响可能与交互作用的影响混合在一起；",
+        "一种因子组合的试验至少被重复做两次才会有混淆；",
+        "三因子的交互作用不能被测量。"
+      ],
+      "answers": [
+        "主因子的影响可能与交互作用的影响混合在一起；"
+      ],
+      "answerLetters": [
+        "B"
+      ],
+      "sourceIndex": 2085,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_59",
+      "type": "single_choice",
+      "question": "我们在进行试验的时候有时会因为单元间的差别而带来试验的误差，为此在可能的情况下我们应对试验运行进行（）；",
+      "options": [
+        "重复试验；",
+        "随机化；",
+        "增加中心点；",
+        "区组化；"
+      ],
+      "answers": [
+        "区组化；"
+      ],
+      "answerLetters": [
+        "D"
+      ],
+      "sourceIndex": 2086,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_60",
+      "type": "single_choice",
+      "question": "通常我们所说六西格玛质量水平对应3.4ppm，是考虑了过程输出质量特性的分布中心相对目标值（）偏移。",
+      "options": [
+        "没有",
+        "有0.5σ",
+        "有1σ",
+        "有1.5σ"
+      ],
+      "answers": [
+        "有1.5σ"
+      ],
+      "answerLetters": [
+        "D"
+      ],
+      "sourceIndex": 2087,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_61",
+      "type": "single_choice",
+      "question": "六西格玛追求过程“又精又准”，将缺陷发生概率降到最低，下列过程该如何做到又精又准（）。",
+      "options": [
+        "只需解决均值偏移的问题即可",
+        "只需解决波动大小的问题既可",
+        "需要同时解决均值和波动的问题",
+        "过程已经做到了有精油准"
+      ],
+      "answers": [
+        "需要同时解决均值和波动的问题"
+      ],
+      "answerLetters": [
+        "C"
+      ],
+      "sourceIndex": 2088,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_62",
+      "type": "multiple_choice",
+      "question": "下列情况中可以判异的有（）",
+      "options": [
+        "连续5点中有4点落在中心线同一侧的B区以外",
+        "连续15点落在中心线两侧的C区内",
+        "连续9点落在中心线同一侧",
+        "连续3点递增或递减",
+        "连续5点落在中心线同一侧"
+      ],
+      "answers": [
+        "连续15点落在中心线两侧的C区内",
+        "连续9点落在中心线同一侧"
+      ],
+      "answerLetters": [
+        "B",
+        "C"
+      ],
+      "sourceIndex": 2089,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_63",
+      "type": "multiple_choice",
+      "question": "试验设的计的基本原则包括（）；",
+      "options": [
+        "重复试验；",
+        "随机化；",
+        "区组化；",
+        "增加中心点；"
+      ],
+      "answers": [
+        "重复试验；",
+        "随机化；",
+        "区组化；"
+      ],
+      "answerLetters": [
+        "A",
+        "B",
+        "C"
+      ],
+      "sourceIndex": 2090,
+      "source": "italent-review"
+    },
+    {
+      "id": "italent_review_1796862987734_66",
+      "type": "multiple_choice",
+      "question": "界定阶段Define是六西格玛DMAIC 项目过程的第一步。在这个阶段，我们应该做的工作包括：（）；",
+      "options": [
+        "确认顾客要求和确定过程；",
+        "更新和完善项目特许任务书",
+        "确定项目度量指标；",
+        "明确问题的主要原因"
+      ],
+      "answers": [
+        "确认顾客要求和确定过程；",
+        "更新和完善项目特许任务书",
+        "确定项目度量指标；"
+      ],
+      "answerLetters": [
+        "A",
+        "B",
+        "C"
+      ],
+      "sourceIndex": 2091,
       "source": "italent-review"
     }
   ]
